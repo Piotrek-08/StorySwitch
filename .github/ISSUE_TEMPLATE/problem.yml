@@ -1,0 +1,47 @@
+name: Report a StorySwitch problem
+description: Help reproduce a setup, profile, import or HUD issue.
+title: "[Desktop 2.1] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove usernames, full file paths, account details and private links.
+        Share a short error excerpt only. Keep full logs, game files and saves on your PC.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What stopped working?
+      options:
+        - Desktop setup or WebView2
+        - Creating or switching profiles
+        - Importing or managing a mod
+        - Free Roam HUD
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: StorySwitch version, Windows version and GTA V Enhanced build
+      placeholder: Desktop 2.1, Windows 11 x64, Steam build number if known
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which profile was active, what did you click and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Relevant error or mod versions
+      description: For HUD problems, include your ScriptHookVDotNet Enhanced version if available.
+      render: text
