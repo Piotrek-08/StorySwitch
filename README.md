@@ -1,10 +1,10 @@
 ![StorySwitch Desktop 2.1 for GTA V Enhanced on Steam, Windows x64](docs/storyswitch.png)
 
 <p align="center">
-  <strong><a href="https://github.com/Piotrek-08/StorySwitch/releases/download/v2.2.1/StorySwitch-Setup-2.2.1.exe">Download 2.2.1 for Windows x64</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/Piotrek-08/StorySwitch/releases/download/v2.2.1/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/Piotrek-08/StorySwitch/releases/latest/download/StorySwitch-Setup.exe">Download the latest version for Windows x64</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/Piotrek-08/StorySwitch/releases/latest/download/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
   <a href="docs/guide.md">Setup guide</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Piotrek-08/StorySwitch/releases/tag/v2.2.1">Release notes</a>
+  <a href="https://github.com/Piotrek-08/StorySwitch/releases/latest">Release notes</a>
 </p>
 
 StorySwitch is a Windows mod manager for **GTA V Enhanced on Steam**. Keep your Story Mode mods in a separate game copy and switch which folder Steam opens from one dashboard.
@@ -14,7 +14,7 @@ StorySwitch is a Windows mod manager for **GTA V Enhanced on Steam**. Keep your 
 
 ## Get started
 
-1. **Install StorySwitch 2.2.1.** The installer is unsigned. Check `StorySwitch-Setup-2.2.1.exe` against the [SHA-256 checksum](https://github.com/Piotrek-08/StorySwitch/releases/download/v2.2.1/SHA256SUMS.txt) before running it. You can install future updates directly in StorySwitch.
+1. **Install StorySwitch.** The installer is unsigned. Check `StorySwitch-Setup.exe` against the [SHA-256 checksum](https://github.com/Piotrek-08/StorySwitch/releases/latest/download/SHA256SUMS.txt) before running it. You can install future updates directly in StorySwitch.
 2. **Open StorySwitch** from Start or the desktop. Back up your saves, then close GTA, Steam including the tray icon, Rockstar Games Launcher and other mod tools before changing game files.
 3. **Choose Custom setup** to create a Story copy with the base tools. If StorySwitch finds your existing copy, skip this step. Both profiles use the same saves.
 4. **Choose a mod** or select **Import mod** to review a ZIP, RAR or 7z archive. Switch to **Story Mode**, wait for the confirmation, then launch the game through Steam.
